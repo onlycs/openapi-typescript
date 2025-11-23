@@ -76,6 +76,7 @@ describe("transformPathsObject", () => {
                 };
                 cookie?: never;
             };
+            security?: never;
             requestBody?: never;
             responses: {
                 /** @description OK */
@@ -344,6 +345,7 @@ describe("transformPathsObject", () => {
                 };
                 cookie?: never;
             };
+            security?: never;
             requestBody?: never;
             responses: {
                 /** @description OK */
